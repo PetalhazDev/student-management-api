@@ -79,7 +79,6 @@ student-management-api/
 git clone https://github.com/PetalhazDev/student-management-api.git
 ```
 
-Replace `YOUR-USERNAME` with your actual GitHub username.
 
 ### 2. Navigate into the project directory
 
