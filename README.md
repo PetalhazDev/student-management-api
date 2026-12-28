@@ -76,7 +76,7 @@ student-management-api/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/student-management-api.git
+git clone https://github.com/PetalhazDev/student-management-api.git
 ```
 
 Replace `YOUR-USERNAME` with your actual GitHub username.
